@@ -1239,6 +1239,11 @@
     "photo": "photos/81e87fdf039d.jpg",
     "website": "https://madreosteria.com"
   },
+  "main street sports|plymouth": {
+    "maps_url": "https://www.google.com/maps/search/Main%20Street%20Sports%20Plymouth%20MA",
+    "photo": null,
+    "website": "https://mainstreetsportsbarandgrill.com"
+  },
   "malachy\u2019s saloon|quincy": {
     "maps_url": "https://www.google.com/maps/search/Malachy%E2%80%99s%20Saloon%20Quincy%20MA",
     "photo": "photos/2880589f7372.jpg",
@@ -2363,6 +2368,11 @@
     "maps_url": "https://www.google.com/maps/search/Tommy%20Doyle%27s%20Sidelines%20Brockton%20MA",
     "photo": "photos/61476deb7f3c.jpg",
     "website": "https://tommydoylespub.com"
+  },
+  "tommy doyles|easton": {
+    "maps_url": "https://www.google.com/maps/search/Tommy%20Doyles%20Easton%20MA",
+    "photo": null,
+    "website": "https://H.Cartwright"
   },
   "tosca|hingham": {
     "maps_url": "https://www.google.com/maps/search/Tosca%20Hingham%20MA",

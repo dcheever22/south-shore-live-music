@@ -1413,6 +1413,12 @@
     "lon": -71.0659049,
     "precision": "venue"
   },
+  "main street sports, plymouth": {
+    "display_name": "39, Main Street, Rocky Nook, Kingston, Plymouth County, Massachusetts, 02364, United States",
+    "lat": 41.9565686,
+    "lon": -70.6642001,
+    "precision": "venue"
+  },
   "malachy\u2019s saloon, quincy": {
     "display_name": "Malachy's Saloon, 51, Granite Street, Quincy Center, Quincy, Norfolk County, Massachusetts, 02169, United States",
     "lat": 42.2481696,
@@ -2706,6 +2712,12 @@
     "display_name": "235;237;243;245, East Ashland Street, Brockton, Plymouth County, Massachusetts, 02402, United States",
     "lat": 42.0953949,
     "lon": -71.0096027,
+    "precision": "venue"
+  },
+  "tommy doyles, easton": {
+    "display_name": "Washington Street, South Easton, Easton, Bristol County, Massachusetts, 02357, United States",
+    "lat": 42.045892,
+    "lon": -71.0802697,
     "precision": "venue"
   },
   "tosca, hingham": {
