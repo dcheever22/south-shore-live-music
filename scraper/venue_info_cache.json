@@ -1809,6 +1809,11 @@
     "photo": null,
     "website": null
   },
+  "royal garden|kingston": {
+    "maps_url": "https://www.google.com/maps/search/Royal%20Garden%20Kingston%20MA",
+    "photo": null,
+    "website": "https://royalgardenchinesefood.com"
+  },
   "ruth gordon amphitheater|hingham shipyard": {
     "maps_url": "https://www.google.com/maps/search/Ruth%20Gordon%20Amphitheater%20Hingham%20Shipyard%20MA",
     "photo": "photos/19adf087aa52.jpg",

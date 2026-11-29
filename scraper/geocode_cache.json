@@ -2057,6 +2057,12 @@
     "lon": -70.9222904,
     "precision": "venue"
   },
+  "royal garden, kingston": {
+    "display_name": "3, Tremont Street, Miramar, Kingston, Plymouth County, Massachusetts, 02364, United States",
+    "lat": 42.0077702,
+    "lon": -70.7297912,
+    "precision": "venue"
+  },
   "ruth gordon amphitheater, hingham shipyard": {
     "display_name": "Hingham Shipyard",
     "lat": 42.2530707,
