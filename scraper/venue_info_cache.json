@@ -1014,6 +1014,11 @@
     "photo": "photos/7b3906504f89.jpg",
     "website": "https://ironwoodhingham.com"
   },
+  "island creek oysters|duxbury": {
+    "maps_url": "https://www.google.com/maps/search/Island%20Creek%20Oysters%20Duxbury%20MA",
+    "photo": null,
+    "website": null
+  },
   "j&g hillside grille|stoughton": {
     "maps_url": "https://www.google.com/maps/search/J%26G%20Hillside%20Grille%20Stoughton%20MA",
     "photo": "photos/57b02716d003.jpg",
@@ -2302,6 +2307,11 @@
   "thomas crane library|quincy": {
     "maps_url": "https://www.google.com/maps/place/Thomas+Crane+Public+Library,+Quincy,+MA+02169/@42.2514177,-71.0006987,17z/data=!3m1!4b1!4m6!3m5!1s0x89e3634b683502c7:0x339cdc97a8583d99!8m2!3d42.2514177!4d-71.0006987!16zL20vMDc5Znlu?entry=ttu&g_ep=EgoyMDI2MDgzMS4wIKXMDSoASAFQAw%3D%3D",
     "photo": "photos/47e94347092a.jpg",
+    "website": null
+  },
+  "thomas crane public library|quincy": {
+    "maps_url": "https://www.google.com/maps/search/Thomas%20Crane%20Public%20Library%20Quincy%20MA",
+    "photo": null,
     "website": null
   },
   "three sips brewing|carver": {

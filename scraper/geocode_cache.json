@@ -1152,6 +1152,12 @@
     "lon": -70.9003409,
     "precision": "venue"
   },
+  "island creek oysters, duxbury": {
+    "display_name": "Duxbury",
+    "lat": 42.0417695,
+    "lon": -70.672259,
+    "precision": "town"
+  },
   "j&g hillside grill": null,
   "j&g hillside grill, none": null,
   "j&g hillside grill, stoughton": {
@@ -2634,6 +2640,12 @@
     "display_name": "Thomas Crane Library, Washington Street, Quincy Center, Quincy, Norfolk County, Massachusetts, 02169, United States",
     "lat": 42.2510438,
     "lon": -70.9999484,
+    "precision": "venue"
+  },
+  "thomas crane public library, quincy": {
+    "display_name": "Thomas Crane Public Library, 40, Washington Street, Quincy Center, Quincy, Norfolk County, Massachusetts, 02169, United States",
+    "lat": 42.2515107,
+    "lon": -71.0008246,
     "precision": "venue"
   },
   "three sips brewing, carver": {
