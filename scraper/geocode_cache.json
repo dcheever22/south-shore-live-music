@@ -393,6 +393,12 @@
     "lon": -70.8616737,
     "precision": "venue"
   },
+  "bog iron brewery, norton": {
+    "display_name": "33, West Main Street, Centre Mills, Norton, Bristol County, Massachusetts, 02766, United States",
+    "lat": 41.9656393,
+    "lon": -71.1901728,
+    "precision": "venue"
+  },
   "bohemian babe, scituate": {
     "display_name": "105, Front Street, Second Cliff, Scituate, Plymouth County, Massachusetts, 02066, United States",
     "lat": 42.194912,
@@ -1340,6 +1346,12 @@
     "lat": 42.0473222,
     "lon": -71.0814358,
     "precision": "town"
+  },
+  "leo\u2019s of braintree, braintree": {
+    "display_name": "589;601, Granite Street, Five Corners, Braintree, Norfolk County, Massachusetts, 02184, United States",
+    "lat": 42.2106191,
+    "lon": -71.0213986,
+    "precision": "venue"
   },
   "leo\u2019s restaurant, braintree": {
     "display_name": "589;601, Granite Street, Five Corners, Braintree, Norfolk County, Massachusetts, 02184, United States",

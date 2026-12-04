@@ -344,6 +344,11 @@
     "photo": "photos/694bc4cf89e6.jpg",
     "website": "https://boathousebistrobeachfront.com"
   },
+  "bog iron brewery|norton": {
+    "maps_url": "https://www.google.com/maps/search/Bog%20Iron%20Brewery%20Norton%20MA",
+    "photo": null,
+    "website": "https://bogironbrewing.com"
+  },
   "bohemian babe|scituate": {
     "maps_url": "https://www.google.com/maps/search/Bohemian%20Babe%20Scituate%20MA",
     "photo": null,
@@ -1178,6 +1183,11 @@
     "maps_url": "https://www.google.com/maps/search/Leandro%E2%80%99s%20S.%20Easton%20MA",
     "photo": "photos/d9a8584a7118.jpg",
     "website": "https://leandrosrestaurant.com"
+  },
+  "leo\u2019s of braintree|braintree": {
+    "maps_url": "https://www.google.com/maps/search/Leo%E2%80%99s%20of%20Braintree%20Braintree%20MA",
+    "photo": null,
+    "website": "https://leosbraintree.com"
   },
   "leo\u2019s restaurant|braintree": {
     "maps_url": "https://www.google.com/maps/search/Leo%E2%80%99s%20Restaurant%20Braintree%20MA",
