@@ -48,3 +48,14 @@ Auto-updated map and listing of live music on Massachusetts's South Shore, sourc
 - **Sue changes her post format**: re-check the block structure in `scraper/parse_sue.py` against a fresh real post (see the comments at the top of that file for the expected shape).
 - **A venue's pin is missing or wrong**: check `scraper/geocode_cache.json` — delete that venue's entry to force a fresh lookup on the next run. Some very informal venue descriptions (e.g. "Plymouth Waterfront") aren't real OpenStreetMap places and will never resolve to an exact pin; the list still shows them, just without a marker.
 - **Scraper breaks after a Facebook change**: check `scraper/scrape.py` for what it expects to find and adjust as needed.
+
+## Paused for the off-season (Dec 2026)
+
+The automatic schedule is **turned off**. The Facebook session expired and every scheduled run was failing ("Session expired or checkpointed"). Nothing else is broken; the project is kept intact for next summer. `site/events.json` is frozen at its last good update, and the workflow can still be run by hand from the Actions tab.
+
+### Resuming after a pause
+
+1. Refresh the session: `cd scraper && source .venv/bin/activate && python login.py`, log into the throwaway account, press Enter. If Facebook put the account behind a checkpoint you can't clear, make a new throwaway account and join the group with it.
+2. Update the `FB_SESSION` secret: `base64 < session.json | pbcopy`, then paste it into **Settings > Secrets and variables > Actions**.
+3. Restore the `schedule:` block in `.github/workflows/scrape.yml` (the commented-out copy is there).
+4. Run the workflow once by hand to confirm it commits fresh data.

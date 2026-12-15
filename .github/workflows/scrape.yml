@@ -1,13 +1,14 @@
 name: Scrape South Shore Live Music
 
 on:
-  schedule:
-    # Every 15 minutes, 9am-11pm ET, and nothing outside that window — no
-    # one's checking for live music at 5am. GitHub Actions cron is always UTC
-    # with no daylight-saving awareness, so these hours (13-23,0-3 UTC) match
-    # 9am-11pm Eastern during EDT (summer); they'll read as 8am-10pm once
-    # EST (winter) kicks in, until shifted back manually.
-    - cron: "*/15 13-23,0-3 * * *"
+  # PAUSED (Dec 2026): the automatic schedule was removed because the Facebook
+  # session expired and every run was failing. To resume next summer, refresh
+  # the session (see README, "Resuming after a pause") and restore this block:
+  #
+  #   schedule:
+  #     # Every 15 minutes, 9am-11pm ET. Cron is UTC with no DST awareness:
+  #     # 13-23,0-3 UTC = 9am-11pm EDT (summer), 8am-10pm EST (winter).
+  #     - cron: "*/15 13-23,0-3 * * *"
   workflow_dispatch: {}       # lets you trigger a run manually from the Actions tab
 
 permissions:
